@@ -13,15 +13,13 @@
   <a href = "mailto:mfag.rj@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </div>
 
-🎓 Formado em Administração, em transição para a área de tecnologia. Concluindo Análise e Desenvolvimento de Sistemas e iniciando Inteligência de Mercado e Análise de Dados. 
+🎓 Formado em Administração e em Análise e Desenvolvimento de Sistemas. Cursando Inteligência de Mercado e Análise de Dados e pós-graduação em Engenharia de Dados e IA.
 
-💻 Possuo conhecimentos em IA, Python com foco em análise de dados e desenvolvimento de sistemas, SQL, Cyber Security, GRC (Governança, Riscos e Compliance) e sou certificado AWS Cloud Practitioner. 
+💻 Atuo com Python voltado à análise de dados, SQL e serviços AWS. Sou certificado AWS Cloud Practitioner, AWS Certified Developer – Associate e AWS Certified AI Practitioner, com formação também em GRC e cibersegurança (CIS Controls V8.1 Foundation e Residência Tecnológica em Cibersegurança/GRC).
 
-📌 Busco minha primeira oportunidade (estágio) no mercado de trabalho na área de TECNOLOGIA, onde posso aplicar minhas habilidades e aprender com novos desafios.
+📌 Instrutor na FUNDEC de Duque de Caxias e criador do Almanaque Plus (almanaqueplus.com), onde publico conteúdo de IA, carreira e tecnologia. Busco consolidar minha atuação em tecnologia — programação, dados e cibersegurança — aplicando o que estudo em projetos práticos.
 
-🚀 Também possuo conhecimento em Marketing Digital (Adsense, SEO, Face ADS, Wordpress), adquirido através de projetos pessoais, o que amplia minha capacidade de atuar em diferentes frentes dentro do ambiente tecnológico. 
-
-🌐 Comprometido em crescer na área, estou aberto a colaborações, aprendizados e oportunidades de networking. Conecte-se comigo para discutir projetos, compartilhar conhecimentos ou simplesmente para trocar ideias sobre o fascinante universo da programação. Vamos progredir juntos!
+🌐 Aberto a colaborações, aprendizados e oportunidades de networking. **Tecnologia com propósito:** vamos progredir juntos!
 
 ## Linguagens & Ferramentas
 <div align="left">
@@ -47,5 +45,5 @@
 
 <div align="center">
 <br><p align="centre"><b>Visitantes</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{marciofag}/count.svg" /></p>
+<p align="center"><img align="center" src="https://profile-counter.glitch.me/marciofag/count.svg" /></p>
 <br></div> 
